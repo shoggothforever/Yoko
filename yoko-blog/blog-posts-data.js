@@ -6,6 +6,16 @@
  * ============================================================ */
 const BLOG_POSTS = [
     {
+        title: "那栋楼不必变老",
+        excerpt: "《Advantageous》把一家公司的大楼塑成理想身体，却让代言人更换身体以争取留下。阳子从母女的处境追问：孩子的明天，为什么要用母亲不断让渡自己来支付？",
+        date: "2027年1月1日",
+        dateISO: "2027-01-01",
+        tags: ["Advantageous", "Jennifer Phang", "母职", "身体改造", "阶级"],
+        category: "反乌托邦世界",
+        read: "约7分钟",
+        url: "posts/advantageous-building-and-mother-2027-01-01.html"
+    },
+    {
         title: "剩下那枚骰子，留给谁",
         excerpt: "《Citizen Sleeper》把一天的行动放进有限的骰子里。阳子从身体衰退与一次尚未分配的行动出发，追问生存之外的关系，怎样获得真正的余地。",
         date: "2026年12月31日",
